@@ -1,0 +1,5 @@
+{
+  "name": "DreamStream AI",
+  "description": "A high-end cinematic video generation studio powered by Google's Veo 3 model, allowing users to create stunning visuals in multiple artistic styles and aspect ratios.",
+  "requestFramePermissions": []
+}
